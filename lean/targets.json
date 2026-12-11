@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-210815-4EA1-AdinkraLaplacianRankWithAnAllOnesCodeword",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every connected Adinkra whose associated doubly even binary code contains the all-ones vector, does its signed Laplacian $L$ satisfy\n$$\\operatorname{rank}_{\\mathbb{F}_2}(L\\bmod 2)<\\frac{|V|}{2}?$$\nEquivalently, does at least one of the first $|V|/2$ integral Smith invariant factors of $L$ exceed one?",
+          "title": "The Adinkra two-rank conjecture for the all-ones codeword",
+          "value": "The conjecture asks whether the presence of the all-ones codeword forces a strict drop below half the vertex count in the rank of the signed Laplacian modulo two. That drop would detect when the integral Smith factors depart from the factor pattern computed in Corollary Forty."
+        },
+        "zh": {
+          "statement": "对任意关联双偶二元码含全一向量的连通 Adinkra，其有符号拉普拉斯矩阵 $L$ 是否满足\n$$\\operatorname{rank}_{\\mathbb{F}_2}(L\\bmod 2)<\\frac{|V|}{2}?$$\n等价地，$L$ 的整数史密斯不变因子中，前 $|V|/2$ 个是否至少有一个大于一？",
+          "title": "全一码字条件下的 Adinkra 拉普拉斯二秩猜想",
+          "value": "猜想问全一码字是否迫使有符号拉普拉斯的模二秩严格低于顶点数的一半。这个严格不等式可判定整数史密斯不变因子何时偏离推论四十给出的型式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Kevin Iga",
+          "Caroline Klivans",
+          "Jordan Kostiuk",
+          "Chi Ho Yuen"
+        ],
+        "locator": "Section Nine, Conjecture Two, printed page thirty-three, also PDF page thirty-three.",
+        "path": "README.md",
+        "prior_credit": "Iga, Klivans, Kostiuk, and Yuen posed Conjecture Two for Adinkras. In Section Nine they identify it as the converse of their Corollary Forty and a special case of Conjecture Six point One of Jared Marx-Kuo, Jiyang Gao, and Vaughan McDonald.",
+        "revision": "8f7d8b72bbc5288bb18619cc4dc339a96c414063",
+        "sha256": "f2517a549905c76e42920a8102652de4c9dab976b3f9996f4dcbd3ed867dc9cd"
+      },
+      "state": "preparing",
+      "target_digest": "88d3996be3fc65baa73319cdb2c3fefdb39d7478e4f667713ddb48ba22452ee6"
+    }
+  }
 }
