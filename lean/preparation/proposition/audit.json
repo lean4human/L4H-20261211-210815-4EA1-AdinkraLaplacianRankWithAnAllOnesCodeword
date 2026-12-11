@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The positive color count and the zero coset supply a nonempty graph with a color matching, which forces an even vertex count.",
+      "clause": "connected-adinkras-and-vertex-order",
+      "conclusion": "Every numbering yields the same rank because changing it simultaneously permutes rows and columns.",
+      "definitions": "The quotient represents the vertices of the connected colored graph, and the finite index type numbers those vertices.",
+      "dependencies": "Theorems Three and Four give existence of signatures and coverage of all connected Adinkras by colored cube quotients.",
+      "hypotheses": "The quantifier includes all the quotient graphs obtained from codes satisfying the double evenness and all-ones hypotheses.",
+      "nonvacuity": "Example Four exhibits a connected quotient of the four-cube with eight vertices satisfying the code hypothesis.",
+      "quantifiers": "The target universally quantifies the positive color count, each code of that length, and each bijective numbering of its cosets.",
+      "scope_and_credit": "The associated single-code formulation of the conjecture follows the connected terminology used by the four authors near Theorem Forty-eight.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-ones word has weight equal to the color count, so admissible counts begin at four and are multiples of four.",
+      "clause": "binary-code-and-all-ones-word",
+      "conclusion": "The strict rank inequality is required for every code satisfying all three premises.",
+      "definitions": "The binary function space models the coordinates, and the filtered cardinality counts exactly the nonzero entries of a word.",
+      "dependencies": "Section Three, subsection Two defines the Hamming weight of a binary word, linear codes and the doubly even condition.",
+      "hypotheses": "Positivity, divisibility of every codeword weight by four, and membership of the all-ones vector are separate premises.",
+      "nonvacuity": "The span of the all-ones vector in length four has exactly the weights zero and four and meets every code premise.",
+      "quantifiers": "Double evenness applies to every vector in the code, including the zero vector, for each universally quantified code.",
+      "scope_and_credit": "The all-ones assumption is the direction of Conjecture Two on page thirty-three, and Corollary Forty treats absence of that word.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Each nonzero direction has order two and produces a perfect matching on the quotient, including in the smallest admissible dimension.",
+      "clause": "colored-quotient-adjacency",
+      "conclusion": "The sum of adjacency indicators gives exactly the ordinary adjacency entry at the indexed vertices.",
+      "definitions": "A direction is the coset represented by the unit word, and its translation implements the colored edge in the cube quotient.",
+      "dependencies": "Section Three, subsection Three and Proposition Two define the coset adjacency and show compatibility with representatives.",
+      "hypotheses": "Double evenness excludes words of weight one and two, so the translations are loopless and distinct colors have distinct neighbors.",
+      "nonvacuity": "The length-four code gives four distinct images of coordinate directions on eight quotient vertices.",
+      "quantifiers": "The definition adds the direction for each color at every coset and tests every ordered pair of finite vertex indices.",
+      "scope_and_credit": "This graph model is the colored quotient used by Iga, Klivans, Kostiuk and Yuen, with arbitrary finite vertex numbering.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The diagonal degree reduces to zero for admissible color counts, as the Lean cast to the binary field already expresses.",
+      "clause": "signed-laplacian-modulo-two",
+      "conclusion": "Both possible signs reduce to one in the field with two elements, leaving the displayed unsigned Laplacian matrix.",
+      "definitions": "The degree diagonal uses the unsigned degree, equal to the color count, and the adjacency term is subtracted.",
+      "dependencies": "Section Two, subsection One defines the signed Laplacian and the first paragraph of Section Seven proves sign independence after reduction.",
+      "hypotheses": "Admissible edges have signs one or minus one, and each vertex has one edge of every color.",
+      "nonvacuity": "Theorems Three and Four allow a totally odd signature on each admissible quotient. A bipartition supplies an allowed height function.",
+      "quantifiers": "For any admissible signature and height, reducing the signed Laplacian gives the same entries for every pair of vertices.",
+      "scope_and_credit": "The reduction applies only to the binary rank calculation. The source treats full integral signature independence in Conjecture One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The perfect matching makes the vertex count even, so division by two in the natural numbers equals the integer half in the source.",
+      "clause": "strict-half-rank",
+      "conclusion": "A strict less-than comparison with half the vertex count is exactly the inequality in the parenthesis of Conjecture Two.",
+      "definitions": "The matrix rank is computed over the field with two elements and the vertex count is the size of the finite quotient index type.",
+      "dependencies": "Section Seven identifies binary rank for the signed Laplacian, and Section Nine states the strict bound for the all-ones case.",
+      "hypotheses": "The graph is nonempty and has a perfect matching in any chosen color because the color count is positive.",
+      "nonvacuity": "Example Four and the page sixteen table give a qualifying eight-vertex case with two unit Smith invariant factors.",
+      "quantifiers": "The strict rank conclusion is tested for each positive color count, each qualifying code and every numbering.",
+      "scope_and_credit": "The target states the strict conclusion asked by the original authors. Proposition Forty-one supplies a non-strict bound in a broader setting.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The even vertex count gives two equal halves. At equality every factor in the first half is one, and paired factors then give the pattern of Corollary Forty.",
+      "clause": "equivalent-smith-factor-condition",
+      "conclusion": "The second half of the factors is even and the first half consists of powers of two. Thus the rank is less than half exactly when a first-half factor exceeds one.",
+      "definitions": "Integral Smith factors are taken in positive divisibility order here. Binary rank counts the odd diagonal entries after reduction.",
+      "dependencies": "Theorem Fifteen, Corollary Seventeen, Lemma Twenty-eight and Theorem Thirty justify the Smith-factor reading in Section Seven.",
+      "hypotheses": "The color count is at least four, so the eigenvalue formula for the signed Laplacian makes it nonsingular.",
+      "nonvacuity": "The length-four example has first-half factors one, one, two and two, so the two descriptions give the same conclusion there.",
+      "quantifiers": "For each admissible code and signature the rank and the Smith-factor formulations apply to the same integer Laplacian.",
+      "scope_and_credit": "The original Conjecture Two itself gives both readings. The target encodes the binary-rank formulation as the single proposition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4b5d8f4a49dbea115391f3497751eb506f0dec7f4f4b7d4044a165e0cefe8180",
+  "repository": "lean4human/L4H-20261211-210815-4EA1-AdinkraLaplacianRankWithAnAllOnesCodeword",
+  "reviewer_operation": "site-review-g5_imvDpXFWUzrrEAYVZ8FXTogFc7pdKEWMDXneocRo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Conjecture Two on page thirty-three is one implication for Adinkras with an associated doubly even code containing the all-ones word. The target covers every such connected colored quotient by the representation theorems of Section Three. The sign and height choices leave the binary matrix unchanged, and the finite numbering leaves the rank unchanged. The condition on the first half of the integral Smith factors is equivalent to the stated strict binary rank inequality by Section Seven. This covers both readings of the same original conclusion.",
+  "source_digest": "f2517a549905c76e42920a8102652de4c9dab976b3f9996f4dcbd3ed867dc9cd",
+  "target_id": "proposition"
+}
